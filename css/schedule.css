@@ -1,0 +1,25 @@
+/* =============================================================
+   3-O'QUVCHI: Tadbir dasturi
+   Branch: feature/schedule
+   HTML hududi: index.html ichidagi "3-O'QUVCHI HUDUDI"
+   Rasmlar: assets/images/schedule-teams.webp
+            assets/images/schedule-start.webp
+            assets/images/schedule-final.webp
+   ============================================================= */
+
+.schedule {
+  /* bo'limning umumiy stillari (kerak bo'lsa) */
+}
+
+/* TODO 1: uchta bandni joylashtiring (yonma-yon kartochkalar yoki ro'yxat) */
+
+/* TODO 2: har bir band: fon var(--color-surface), burchak var(--radius), ichki bo'sh joy */
+
+/* TODO 3: vaqt (15:00) katta va yorqin bo'lsin: rangi var(--color-accent) */
+
+/* TODO 4: tadbir nomi vaqtdan kichikroq, lekin aniq o'qilsin */
+
+/* TODO 5: telefonda bandlar ustma-ust tursin, vaqt va nom bir-biriga yopishib qolmasin */
+@media (max-width: 768px) {
+
+}

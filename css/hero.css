@@ -1,0 +1,25 @@
+/* =============================================================
+   1-O'QUVCHI: Menyu va bosh ekran
+   Branch: feature/hero
+   HTML hududi: index.html ichidagi "1-O'QUVCHI HUDUDI"
+   Rasm: assets/images/hero-game-room.webp
+   ============================================================= */
+
+.hero {
+  padding: 48px 0;
+  /* TODO 1: bosh ekranga yuqori va pastdan ko'proq bo'sh joy bering (padding), masalan maketdagidek */
+}
+
+/* TODO 2: menyu (nav). Logo chapda, havolalar o'ngda turishi uchun display: flex ishlating */
+
+/* TODO 3: menyu havolalari. Rangi var(--color-muted), ustiga borganda var(--color-text) */
+
+/* TODO 4: matn va rasmni yonma-yon joylashtiring (flex yoki grid).
+   Maslahat: rasmni background-image qilib ham qo'yish mumkin */
+
+/* TODO 5: qisqa taklif matni kulrang bo'lsin va juda keng bo'lmasin (max-width) */
+
+/* TODO 6: telefonda matn va rasm ustma-ust tursin, menyu sig'masa yashirilsin yoki pastga tushsin */
+@media (max-width: 768px) {
+
+}

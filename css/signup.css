@@ -1,0 +1,30 @@
+/* =============================================================
+   4-O'QUVCHI: Ro'yxatdan o'tish formasi va footer
+   Branch: feature/signup
+   HTML hududi: index.html ichidagi "4-O'QUVCHI HUDUDI"
+   Rasm (ixtiyoriy): assets/images/signup-clipboard.webp
+   ============================================================= */
+
+.signup {
+  /* bo'limning umumiy stillari (kerak bo'lsa) */
+}
+
+/* TODO 1: forma: fon var(--color-surface), burchak var(--radius), ichki bo'sh joy.
+   Elementlar ustma-ust tursin (display: flex; flex-direction: column;) */
+
+/* TODO 2: label va input orasida kichik, maydonlar orasida kattaroq bo'sh joy */
+
+/* TODO 3: input va select: to'q fon, oq matn, chegara var(--color-border),
+   burchak var(--radius-small), shrift: font-family: inherit */
+
+/* TODO 4: rasm ishlatsangiz, katta ekranda forma bilan yonma-yon tursin */
+
+.footer {
+  padding: 32px 0;
+  /* TODO 5: footer: tepasida ingichka chiziq (border-top), kulrang matn, yetarli bo'sh joy */
+}
+
+/* TODO 6: telefonda forma butun kenglikni egallasin */
+@media (max-width: 768px) {
+
+}

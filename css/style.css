@@ -1,0 +1,137 @@
+/* =============================================================
+   UMUMIY STILLAR (style.css)
+   Bu faylni butun jamoa ishlatadi. O'quvchilar uni O'ZGARTIRMAYDI.
+   Yangi stil kerak bo'lsa, o'z bo'limingiz faylida yozing.
+   ============================================================= */
+
+/* ---------- Ranglar va o'lchamlar ----------
+   O'z faylingizda shunday ishlating: color: var(--color-accent); */
+:root {
+  --color-bg: #0a1121;        /* sahifa foni (to'q ko'k) */
+  --color-surface: #0f172a;   /* kartochka va forma foni */
+  --color-border: #22304d;    /* ingichka chiziqlar, input chegarasi */
+  --color-text: #eef0f5;      /* asosiy matn (oq) */
+  --color-muted: #a3a9b8;     /* ikkinchi darajali matn (kulrang) */
+  --color-accent: #22d3ee;    /* tugmalar va vaqtlar (yorqin havorang) */
+
+  --font-main: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --radius: 16px;             /* kartochka burchagi */
+  --radius-small: 10px;       /* tugma va input burchagi */
+  --page-width: 1100px;       /* sahifa kengligi */
+}
+
+/* ---------- Asosiy sozlamalar ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-main);
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  font-size: 64px;
+  line-height: 1.05;
+  font-weight: 600;
+}
+
+h2 {
+  font-size: 40px;
+  line-height: 1.15;
+  font-weight: 600;
+  margin-bottom: 32px;
+}
+
+h3 {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+a {
+  color: inherit;
+}
+
+/* Rasm hech qachon o'z qutisidan chiqib ketmaydi */
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* ---------- Konteyner: kontent markazda va bir xil kenglikda ---------- */
+.container {
+  width: 100%;
+  max-width: var(--page-width);
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Har bir bo'lim orasida bir xil bo'sh joy */
+main > section {
+  padding: 80px 0;
+}
+
+/* ---------- Tugma (hero va signup ikkalasi ishlatadi) ----------
+   HTML: <a href="#signup" class="btn">Qatnashaman</a> */
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  border: none;
+  border-radius: var(--radius-small);
+  background-color: var(--color-accent);
+  color: var(--color-bg);
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+/* ---------- Starter yordamchisi ----------
+   Kesik chiziqli quti "bu yerni hali kimdir qurishi kerak" degani.
+   O'z bo'limingizni qurib bo'lgach, .starter-hint paragrafini index.html'dan o'chiring. */
+.starter-hint {
+  padding: 16px 20px;
+  border: 2px dashed var(--color-border);
+  border-radius: var(--radius-small);
+  color: var(--color-muted);
+}
+
+/* ---------- Telefon uchun ----------
+   Barcha bo'limlar bir xil chegarani ishlatsin: 768px.
+   O'z faylingizda: @media (max-width: 768px) { ... } */
+@media (max-width: 768px) {
+  body {
+    font-size: 16px;
+  }
+
+  h1 {
+    font-size: 44px;
+  }
+
+  h2 {
+    font-size: 32px;
+  }
+
+  main > section {
+    padding: 56px 0;
+  }
+}

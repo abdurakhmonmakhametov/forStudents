@@ -1,0 +1,26 @@
+/* =============================================================
+   2-O'QUVCHI: O'yinlar kartochkalari
+   Branch: feature/games
+   HTML hududi: index.html ichidagi "2-O'QUVCHI HUDUDI"
+   Rasmlar: assets/images/minecraft-world.webp
+            assets/images/football-stadium.webp
+            assets/images/rocket-car-arena.webp
+   ============================================================= */
+
+.games {
+  /* bo'limning umumiy stillari (kerak bo'lsa) */
+}
+
+/* TODO 1: uchta kartochkani o'rab turgan blok katta ekranda yonma-yon tursin
+   (display: flex; gap: 20px;) */
+
+/* TODO 2: kartochka: fon var(--color-surface), burchak var(--radius), overflow: hidden */
+
+/* TODO 3: kartochka rasmi bir xil balandlikda bo'lsin (height + object-fit: cover) */
+
+/* TODO 4: nom va tavsif uchun ichki bo'sh joy, tavsif rangi var(--color-muted) */
+
+/* TODO 5: telefonda kartochkalar ustma-ust tursin (flex-direction: column) */
+@media (max-width: 768px) {
+
+}

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PDP Junior Game Night</title>
+
+  <!-- Shrift. Internet bo'lmasa ham sahifa ochiladi, oddiy shrift bilan. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Barcha CSS fayllar oldindan ulangan. Bu qatorlarni o'zgartirmang. -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/games.css">
+  <link rel="stylesheet" href="css/schedule.css">
+  <link rel="stylesheet" href="css/signup.css">
+</head>
+<body>
+
+  <!-- ============================================================
+       1-O'QUVCHI HUDUDI BOSHLANDI · branch: feature/hero
+       Faqat shu hudud ichida va css/hero.css faylida ishlang.
+       ============================================================ -->
+  <header id="hero" class="hero">
+    <div class="container">
+
+      <!-- TODO: yuqori menyu (nav). Havolalar: #hero, #games, #schedule, #signup -->
+
+      <h1>PDP Junior Game Night</h1>
+      <p class="starter-hint">1-o‘quvchi: menyu, qisqa taklif, asosiy rasm va “Qatnashaman” tugmasi shu yerda bo‘ladi.</p>
+
+      <!-- TODO: qisqa taklif matni (p) -->
+      <!-- TODO: rasm: assets/images/hero-game-room.webp -->
+      <!-- TODO: "Qatnashaman" tugmasi: <a href="#signup" class="btn">Qatnashaman</a> -->
+
+    </div>
+  </header>
+  <!-- ============================================================
+       1-O'QUVCHI HUDUDI TUGADI
+       ============================================================ -->
+
+
+  <main>
+
+    <!-- ============================================================
+         2-O'QUVCHI HUDUDI BOSHLANDI · branch: feature/games
+         Faqat shu hudud ichida va css/games.css faylida ishlang.
+         ============================================================ -->
+    <section id="games" class="games">
+      <div class="container">
+
+        <h2>O‘yinlar</h2>
+        <p class="starter-hint">2-o‘quvchi: Minecraft, FC va Rocket League uchun uchta kartochka shu yerda bo‘ladi.</p>
+
+        <!-- TODO: uchta kartochka. Har birida rasm, nom (h3) va bir jumlalik tavsif (p).
+             Rasmlar:
+             assets/images/minecraft-world.webp
+             assets/images/football-stadium.webp
+             assets/images/rocket-car-arena.webp -->
+
+      </div>
+    </section>
+    <!-- ============================================================
+         2-O'QUVCHI HUDUDI TUGADI
+         ============================================================ -->
+
+
+    <!-- ============================================================
+         3-O'QUVCHI HUDUDI BOSHLANDI · branch: feature/schedule
+         Faqat shu hudud ichida va css/schedule.css faylida ishlang.
+         ============================================================ -->
+    <section id="schedule" class="schedule">
+      <div class="container">
+
+        <h2>Tadbir dasturi</h2>
+        <p class="starter-hint">3-o‘quvchi: 15:00, 15:30 va 17:00 dagi uchta band shu yerda bo‘ladi.</p>
+
+        <!-- TODO: uchta band. Har birida vaqt va tadbir nomi.
+             15:00 — Jamoalarga bo‘linish   (assets/images/schedule-teams.webp)
+             15:30 — Turnir boshlanishi     (assets/images/schedule-start.webp)
+             17:00 — Final                  (assets/images/schedule-final.webp) -->
+
+      </div>
+    </section>
+    <!-- ============================================================
+         3-O'QUVCHI HUDUDI TUGADI
+         ============================================================ -->
+
+
+    <!-- ============================================================
+         4-O'QUVCHI HUDUDI BOSHLANDI · branch: feature/signup
+         Faqat shu hudud ichida va css/signup.css faylida ishlang.
+         Footer ham shu hududda.
+         ============================================================ -->
+    <section id="signup" class="signup">
+      <div class="container">
+
+        <h2>Ro‘yxatdan o‘tish</h2>
+        <p class="starter-hint">4-o‘quvchi: ism maydoni, o‘yin tanlash va “Yozilish” tugmasi bor forma shu yerda bo‘ladi.</p>
+
+        <!-- TODO: forma.
+             - label + majburiy ism maydoni (input ... required), label'ning for'i input'ning id'siga teng bo'lsin
+             - label + select: Minecraft, FC, Rocket League
+             - <button type="submit" class="btn">Yozilish</button>
+             Rasm (ixtiyoriy): assets/images/signup-clipboard.webp -->
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>PDP Junior · Game Night</p>
+      <!-- TODO: footer'ni chiroyli qiling (logo, menyu yoki tadbir vaqti) -->
+    </div>
+  </footer>
+  <!-- ============================================================
+       4-O'QUVCHI HUDUDI TUGADI
+       ============================================================ -->
+
+</body>
+</html>
